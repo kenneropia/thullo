@@ -3,9 +3,9 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "dev": "nodemon index.js",
+    "dev": "node init && nodemon index.js",
     "client": "cd ../frontend && set PORT=3001 && npm start",
-    "start": "concurrently \"npm run server\" \"npm run client\""
+    "start": "node init && concurrently \"npm run server\" \"npm run client\""
   },
   "dependencies": {
     "aws-sdk": "^2.1148.0",
